@@ -1,0 +1,20 @@
+{
+  "version": "2.0",
+  "app_name": "task-manager-api",
+  "stages": {
+    "dev": {
+      "api_gateway_stage": "api",
+      "lambda_timeout": 10,
+      "lambda_memory_size": 128,
+      "dynamodb_tables": [
+        {
+          "table_name": "simple-task-manager",
+          "partition_key": {
+            "name": "task_id",
+            "type": "S"
+          }
+        }
+      ]
+    }
+  }
+}
